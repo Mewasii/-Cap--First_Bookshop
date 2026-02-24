@@ -1,0 +1,25 @@
+{
+  "name": "cap-project",
+  "version": "1.0.0",
+  "description": "CAP project with HANA Cloud",
+  "dependencies": {
+    "@sap/cds": "^8",
+    "@sap/cds-hana": "^2.1.0",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^8",
+    "hdb": "^2.26.4"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "cds": {
+    "requires": {
+      "db": "hana"
+    }
+  },
+  "sapux": [
+    "app/book-management"
+  ]
+}

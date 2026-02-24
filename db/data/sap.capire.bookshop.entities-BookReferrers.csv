@@ -1,0 +1,5 @@
+ID,book_ID,referrer_ID,quote,createdAt,createdBy,modifiedAt,modifiedBy
+13543682-30a5-41ec-ac3a-ecea9fce8a0e,374544,9389718,quote-13543682,2007-06-14T17:00:00.000Z,createdBy.82ade@example.com,2014-07-21T17:00:00.000Z,modifiedBy.82ade@example.org
+13543683-d9b2-4573-b393-96e82d577184,374544,9389718,quote-13543683,2003-08-02T17:00:00.000Z,createdBy.82adf@example.com,2005-02-07T17:00:00.000Z,modifiedBy.82adf@example.org
+13543684-30a5-41ec-ac3a-ecea9fce8a0e,374545,9389718,quote-13543682,2007-06-14T17:00:00.000Z,createdBy.82ade@example.com,2014-07-21T17:00:00.000Z,modifiedBy.82ade@example.org
+13543685-d9b2-4573-b393-96e82d577184,374545,9389718,quote-13543683,2003-08-02T17:00:00.000Z,createdBy.82adf@example.com,2005-02-07T17:00:00.000Z,modifiedBy.82adf@example.org

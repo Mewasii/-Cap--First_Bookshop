@@ -1,0 +1,5 @@
+ID,book_ID,rating,comment,r_date,createdAt,createdBy,modifiedAt,modifiedBy
+14506313,374544,4,comment-14506313,2015-08-03,2020-03-04T17:00:00.000Z,createdBy.8mx55@example.net,2021-03-29T17:00:00.000Z,modifiedBy.8mx55@example.org
+14506314,374544,1,comment-14506314,2014-05-16,2023-08-17T17:00:00.000Z,createdBy.8mx56@example.net,2005-03-23T17:00:00.000Z,modifiedBy.8mx56@example.com
+14506315,374545,4,comment-14506313,2015-08-03,2020-03-04T17:00:00.000Z,createdBy.8mx55@example.net,2021-03-29T17:00:00.000Z,modifiedBy.8mx55@example.org
+14506316,374545,1,comment-14506314,2014-05-16,2023-08-17T17:00:00.000Z,createdBy.8mx56@example.net,2005-03-23T17:00:00.000Z,modifiedBy.8mx56@example.com

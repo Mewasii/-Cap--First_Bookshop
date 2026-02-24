@@ -1,0 +1,17 @@
+### Bước 1: Tạo bản ghi nháp (Draft New)
+# @name createDraft
+POST http://localhost:8080/odata/v4/browse/Books
+Content-Type: application/json
+Authorization: Basic admin admin
+
+{}
+
+### Bước 2: Thực hiện PATCH để kích hoạt Java Handler
+# Thay ID_CUA_BAN bằng ID nhận được từ Bước 1 (ví dụ: 1001)
+PATCH http://localhost:8080/odata/v4/browse/Books(ID=1,IsActiveEntity=false)
+Content-Type: application/json
+Authorization: Basic admin admin
+
+{
+  "title": "Cập nhật để test Handler"
+}

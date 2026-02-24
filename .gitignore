@@ -1,0 +1,46 @@
+
+**/gen/
+**/edmx/
+*.db
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+schema*.sql
+default-env.json
+
+**/bin/
+**/target/
+.flattened-pom.xml
+.classpath
+.project
+.settings
+
+**/node/
+**/node_modules/
+
+**/.mta/
+*.mtar
+
+*.log*
+gc_history*
+hs_err*
+*.tgz
+*.iml
+
+.vscode
+.idea
+.reloadtrigger
+
+# --- Bổ sung riêng cho project hiện tại ---
+# Bỏ qua file lỗi sinh ra trong quá trình gen code
+[object Object]
+
+# Bỏ qua thư mục chứa file build deploy
+mta_archives/
+
+# Bỏ qua các file nén trong thư mục resources
+*.zip
+
+# Bỏ qua các file chứa biến môi trường nhạy cảm
+.env
+*.env
